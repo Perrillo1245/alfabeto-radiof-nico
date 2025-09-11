@@ -25,7 +25,7 @@ def generador():
 
 
 
-    #Se ejecuta si todo esta correcto
+    #Se ejecuta si todo esta correcto.
     else:
 
         print(lista)
